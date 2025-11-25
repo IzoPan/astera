@@ -1,8 +1,8 @@
-2024/12/12-10:56:23.449806 723485600640 Recovering log #701
-2024/12/12-10:56:23.455668 723485600640 Delete type=0 #701
-2024/12/12-10:56:23.455693 723485600640 Delete type=3 #699
-2024/12/14-01:25:57.297807 72347d600640 Level-0 table #706: started
-2024/12/14-01:25:57.298443 72347d600640 Level-0 table #706: 0 bytes OK
-2024/12/14-01:25:57.304526 72347d600640 Delete type=0 #704
-2024/12/14-01:25:57.307796 72347d600640 Manual compaction at level-0 from '!combats!8Qac4FVsqdhuYJWR' @ 72057594037927935 : 1 .. '!combats!8Qac4FVsqdhuYJWR' @ 0 : 0; will stop at (end)
-2024/12/14-01:25:57.310668 72347d600640 Manual compaction at level-1 from '!combats!8Qac4FVsqdhuYJWR' @ 72057594037927935 : 1 .. '!combats!8Qac4FVsqdhuYJWR' @ 0 : 0; will stop at (end)
+2025/03/08-21:56:39.951073 7ee55d600640 Recovering log #839
+2025/03/08-21:56:39.956348 7ee55d600640 Delete type=0 #839
+2025/03/08-21:56:39.956372 7ee55d600640 Delete type=3 #837
+2025/03/09-00:29:26.167877 7ee553e00640 Level-0 table #845: started
+2025/03/09-00:29:26.168235 7ee553e00640 Level-0 table #845: 0 bytes OK
+2025/03/09-00:29:26.170172 7ee553e00640 Delete type=0 #843
+2025/03/09-00:29:26.176251 7ee553e00640 Manual compaction at level-0 from '!combats!8Qac4FVsqdhuYJWR' @ 72057594037927935 : 1 .. '!combats!JVJQxSyPKSVDnfVn' @ 0 : 0; will stop at (end)
+2025/03/09-00:29:26.176286 7ee553e00640 Manual compaction at level-1 from '!combats!8Qac4FVsqdhuYJWR' @ 72057594037927935 : 1 .. '!combats!JVJQxSyPKSVDnfVn' @ 0 : 0; will stop at (end)

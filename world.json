@@ -3,11 +3,13 @@
   "id": "astera",
   "system": "dnd5e",
   "joinTheme": "default",
-  "coreVersion": "11.315",
+  "coreVersion": "12.343",
   "compatibility": {
-    "minimum": "11",
-    "verified": "11"
+    "minimum": "12",
+    "verified": "12.343"
   },
-  "systemVersion": "3.3.1",
-  "lastPlayed": "Tue Dec 17 2024 11:21:38 GMT+0100 (hora estándar de Europa central)"
+  "systemVersion": "4.3.9",
+  "lastPlayed": "Mon Jun 09 2025 08:21:44 GMT+0000 (Coordinated Universal Time)",
+  "playtime": 1504475,
+  "background": "https://i.ibb.co/fzpffsP7/Mapa-Sumrafis-v1.png"
 }

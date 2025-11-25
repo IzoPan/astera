@@ -1,8 +1,8 @@
-2024/12/12-10:56:23.547022 723486000640 Recovering log #723
-2024/12/12-10:56:23.552026 723486000640 Delete type=3 #721
-2024/12/12-10:56:23.552059 723486000640 Delete type=0 #723
-2024/12/14-01:25:57.304600 72347d600640 Level-0 table #729: started
-2024/12/14-01:25:57.304992 72347d600640 Level-0 table #729: 0 bytes OK
-2024/12/14-01:25:57.307685 72347d600640 Delete type=0 #727
-2024/12/14-01:25:57.310653 72347d600640 Manual compaction at level-0 from '!playlists!1U6B1DUiUstZviZs' @ 72057594037927935 : 1 .. '!playlists.sounds!wONcmF3CCnVFMKgW.w35q15qwstuzu0Za' @ 0 : 0; will stop at (end)
-2024/12/14-01:25:57.315917 72347d600640 Manual compaction at level-1 from '!playlists!1U6B1DUiUstZviZs' @ 72057594037927935 : 1 .. '!playlists.sounds!wONcmF3CCnVFMKgW.w35q15qwstuzu0Za' @ 0 : 0; will stop at (end)
+2025/03/08-21:56:40.099284 7ee55b800640 Recovering log #864
+2025/03/08-21:56:40.135071 7ee55b800640 Delete type=0 #864
+2025/03/08-21:56:40.135100 7ee55b800640 Delete type=3 #862
+2025/03/09-00:29:26.244092 7ee553e00640 Level-0 table #869: started
+2025/03/09-00:29:26.244449 7ee553e00640 Level-0 table #869: 0 bytes OK
+2025/03/09-00:29:26.246212 7ee553e00640 Delete type=0 #867
+2025/03/09-00:29:26.251071 7ee553e00640 Manual compaction at level-0 from '!playlists!1U6B1DUiUstZviZs' @ 72057594037927935 : 1 .. '!playlists.sounds!wONcmF3CCnVFMKgW.w35q15qwstuzu0Za' @ 0 : 0; will stop at (end)
+2025/03/09-00:29:26.251117 7ee553e00640 Manual compaction at level-1 from '!playlists!1U6B1DUiUstZviZs' @ 72057594037927935 : 1 .. '!playlists.sounds!wONcmF3CCnVFMKgW.w35q15qwstuzu0Za' @ 0 : 0; will stop at (end)
